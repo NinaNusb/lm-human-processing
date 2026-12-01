@@ -1,0 +1,27 @@
+=== 1/5 Counting and sorting n-grams ===
+Reading /home/nnusbaumer/PhD/modeling_2/surprisal_rt_correlation/data/processed/wikitext-103/tokenized/train_tokenized_pythia.txt
+----5---10---15---20---25---30---35---40---45---50---55---60---65---70---75---80---85---90---95--100
+****************************************************************************************************
+Unigram tokens 116096102 types 32546
+=== 2/5 Calculating and sorting adjusted counts ===
+Chain sizes: 1:390552 2:13171580928 3:24696717312 4:39514742784 5:57625673728
+Statistics:
+1 32546 D1=0.411824 D2=1.13248 D3+=1.78535
+2 7303896 D1=0.699009 D2=1.08902 D3+=1.42071
+3 34764053 D1=0.807848 D2=1.1332 D3+=1.35921
+4 64283346 D1=0.884673 D2=1.21045 D3+=1.37278
+5 80928875 D1=0.866124 D2=1.36518 D3+=1.46869
+Memory estimate for binary LM:
+type      MB
+probing 3824 assuming -p 1.5
+probing 4432 assuming -r models -p 1.5
+trie    1770 without quantization
+trie     952 assuming -q 8 -b 8 quantization 
+trie    1529 assuming -a 22 array pointer compression
+trie     711 assuming -a 22 -q 8 -b 8 array pointer compression and quantization
+=== 3/5 Calculating and sorting initial probabilities ===
+Chain sizes: 1:390552 2:116862336 3:695281060 4:1542800304 5:2266008500
+=== 4/5 Calculating and writing order-interpolated probabilities ===
+Chain sizes: 1:390552 2:116862336 3:695281060 4:1542800304 5:2266008500
+=== 5/5 Writing ARPA model ===
+Name:lmplz	VmPeak:132016644 kB	VmRSS:7280 kB	RSSMax:25549248 kB	user:159.911	sys:78.3572	CPU:238.268	real:189.571

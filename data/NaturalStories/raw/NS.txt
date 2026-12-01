@@ -1,0 +1,8 @@
+Get the NaturalStories corpus from https://aclanthology.org/L18-1012/
+
+You'll need:
+- naturalstories_RTS/all_stories.tok
+- naturalstories_RTS/processed_RTs.tsv
+- freqs/freqs-1.tsv
+- parses/stories-aligned.conllx
+- words.tsv
