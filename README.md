@@ -33,10 +33,10 @@ surprisal-rt-correlation/
 ### Preprocess the data for which you want to extract the surprisal
 Use ModelingRT conda env.
 Follow the procedure in `surprisal_analysis/1_preprocessin/preprocessing.sh`. This includes:
-    - formatting and tokenizing Wikitext-103 for KenLM training
-    - formatting and tokenizing the behavioral sentences (the tokenized version is used for KenLM's surprisal extraction)
-    - formatting the reading time files
-    - formatting the metadata files
+- formatting and tokenizing Wikitext-103 for KenLM training
+- formatting and tokenizing the behavioral sentences (the tokenized version is used for KenLM's surprisal extraction)
+- formatting the reading time files
+- formatting the metadata files
 
 
 ### Training KenLM
